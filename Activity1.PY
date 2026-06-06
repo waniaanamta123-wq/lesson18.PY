@@ -1,0 +1,9 @@
+emptylist=[]
+print(emptylist)
+numbers=[1,2,3,4,5]
+print(numbers)
+triples=[1,2,3]*3
+print(triples)
+reverse=[500,400,300,200,100,0]
+reverse=reverse[::-1]
+print(reverse)
